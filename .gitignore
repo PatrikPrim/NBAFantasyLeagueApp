@@ -1,0 +1,29 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Kotlin compiler caches and JVM crash logs
+.kotlin/
+hs_err_pid*.log
+
+# Python fetcher: virtual environment and bytecode caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local secrets and scratch files
+password.txt
+tokenstring.txt

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.NBAFantasy" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Matches the NBA-blue app bar; status bar icons stay light. -->
+        <item name="android:statusBarColor">#FF1D428A</item>
+        <item name="android:colorPrimary">#FF1D428A</item>
+        <item name="android:colorAccent">#FFC8102E</item>
+    </style>
+</resources>

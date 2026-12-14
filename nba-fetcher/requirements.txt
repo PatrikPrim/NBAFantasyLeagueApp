@@ -1,0 +1,8 @@
+# NBA stats fetcher (FastAPI service on port 8000)
+# Install: python -m venv venv, then venv/Scripts/pip install -r requirements.txt (Windows)
+# Run:     venv/Scripts/python -m uvicorn main:app --port 8000
+
+fastapi==0.124.2
+uvicorn[standard]==0.38.0
+# 1.12.0 or newer is required: older versions time out against stats.nba.com.
+nba_api==1.12.0
